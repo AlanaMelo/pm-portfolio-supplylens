@@ -5,6 +5,20 @@
 ![Version](https://img.shields.io/badge/versão-0.9.1-orange)
 ![PRD](https://img.shields.io/badge/PRD-v1.2-yellow)
 
+---
+
+## Overview
+
+Mid-market manufacturers lose an average of 8% of annual revenue to supply chain disruptions — yet most still manage supplier relationships through spreadsheets and legacy ERP systems with no real-time visibility layer. SupplyLens was designed to solve exactly this: a B2B SaaS platform that transforms fragmented supplier data into actionable risk alerts, without replacing existing ERP infrastructure.
+
+The discovery phase involved 14 in-depth interviews with CFOs, Supply Chain Managers, and Senior Buyers across manufacturing companies with 200–2,000 employees. The core insight: teams weren't lacking data — they were drowning in it, with no system to surface what actually mattered. This shifted the product positioning from "analytics platform" to "exception management layer," a decision that directly shaped the entire roadmap.
+
+Competitive analysis covered Resilinc, FourKites, project44, and Elementum — revealing a clear gap in the mid-market segment, where enterprise solutions were overbuilt and overpriced. The go-to-market strategy prioritized Totvs and SAP integrations over advanced features, validated through RICE scoring with explicit calculations for each initiative.
+
+The project includes a complete PRD with 25+ user stories and acceptance criteria, a 12-month roadmap divided by quarter, a 5-experiment A/B testing plan with sample size calculations, and a full analytics instrumentation plan covering 20+ events across Segment and Amplitude.
+
+---
+
 ## Visão Geral
 
 **SupplyLens** é uma plataforma SaaS B2B de visibilidade da cadeia de suprimentos para fabricantes de médio porte no Brasil e América Latina. O produto conecta dados de fornecedores, ERPs legados e dados de mercado para entregar alertas de risco, visibilidade de estoque e relatórios de exceção em tempo real — sem substituir os sistemas existentes.
